@@ -8,6 +8,7 @@ Use SQL to:
 ✅ Run Exploratory Data Analysis (EDA) on product categories, availability, and pricing inconsistencies
 ✅ Perform Data Cleaning: handle nulls, remove invalid entries, and convert prices from paise to rupees
 ✅ Write business-driven queries that reveal insights on pricing, inventory, stock availability, revenue, and more
+
 📁 Dataset
 Source: Kaggle (zepto_v2.csv), originally scraped from Zepto's official product listings
 Structure: each row is a unique SKU (Stock Keeping Unit). Duplicate product names are expected, since the same product can appear in different package sizes, weights, discounts, or categories
@@ -22,6 +23,7 @@ availableQuantity	Units available in inventory
 weightInGms	Product weight in grams
 outOfStock	Flag indicating stock availability
 quantity	Units per package
+
 🔧 Project Workflow
 
 1. Database and table creation
